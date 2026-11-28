@@ -85,7 +85,17 @@ O notebook `SmartOccupancy_AI_Final.ipynb` organiza o desenvolvimento nas seguin
 - Conta Google com acesso ao Google Drive.
 - Acesso ao Google Colab.
 - Acesso ao repositório público no GitHub.
-- Arquivo `occupancy_completo.zip`, obtido pela pasta de dados indicada neste README.
+- Arquivo `occupancy_completo.zip`, obtido pela pasta de dados indicada na seção 3.
+
+### Instalação das dependências
+
+O arquivo `requirements.txt` contém as bibliotecas externas utilizadas no projeto.
+
+Para instalar as dependências em um ambiente Python, execute:
+
+```bash
+pip install -r requirements.txt
+```
 
 ### Procedimento de execução
 
@@ -158,10 +168,18 @@ smartoccupancy-ai/
 │
 ├── SmartOccupancy_AI_Final.ipynb
 ├── README.md
+├── requirements.txt
 └── .gitignore
 ```
 
-O arquivo compactado com a base de dados é obtido separadamente pelo link disponibilizado neste documento, conforme o procedimento de execução.
+**Descrição dos arquivos:**
+
+- `SmartOccupancy_AI_Final.ipynb`: notebook com as etapas de análise exploratória, preparação dos dados, engenharia de atributos, treinamento e avaliação dos modelos.
+- `README.md`: documentação do projeto, tecnologias utilizadas, acesso aos dados e instruções de execução.
+- `requirements.txt`: relação das bibliotecas externas necessárias para executar o projeto.
+- `.gitignore`: definição dos arquivos e diretórios que não devem ser incluídos no controle de versão.
+
+A base de dados é obtida separadamente pelo link disponibilizado na seção 3, conforme o procedimento de execução.
 
 ## 10. Melhorias futuras
 
