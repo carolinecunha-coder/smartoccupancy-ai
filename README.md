@@ -200,4 +200,4 @@ https://github.com/carolinecunha-coder/smartoccupancy-ai
 **Notebook:** `SmartOccupancy_AI_Final.ipynb`
 
 **Vídeo de apresentação:**  
-[Inserir aqui o link público do vídeo de apresentação do projeto]
+[https://drive.google.com/file/d/1JWiE73p-o512347o0rS-YYXjspIBOder/view?usp=sharing]
